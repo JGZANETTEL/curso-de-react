@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import AddTasks from "./components/AddTask";
 import Tasks from "./components/Task";
 import {v4} from 'uuid';
+import BackGraund from "./components/BackGraund";
 function App() {
   //states 
 
@@ -48,7 +49,7 @@ function App() {
 
 
 return (
-  <div className="w-screen h-screen bg-slate-500 flex justify-center p-6">
+  <BackGraund>
     <div className="w-[500px] space-y-4">
       <h1 className="text-3xl text-slate-100 font-bold text-center">Gerenciador De Tarefas</h1>
       <AddTasks onAddTaskSubmit={onAddTaskSubmit}/>
@@ -61,7 +62,7 @@ return (
 
 
     </div>
-  </div>
+  </BackGraund>
   );
 }
 

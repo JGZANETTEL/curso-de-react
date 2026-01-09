@@ -16,7 +16,7 @@ function Tasks({tasks, onTaskClick, onDeleteTaskClick}) {
 
 
     return (
-        <ul className={`space-y-4 p-6 bg-slate-200  rounded-md shadow ${tasks.length === 0? "hidden":"block"}`}
+        <ul className={`space-y-4 p-6 bg-slate-200/95 rounded-md shadow ${tasks.length === 0? "hidden":"block"}`}
         >{tasks.map((task) => (
             <li  key={task.id} className="flex gap-2">
                 <button 

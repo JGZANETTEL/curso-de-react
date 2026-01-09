@@ -1,5 +1,6 @@
 import { ChevronsLeft } from "lucide-react";
 import { useNavigate, useSearchParams } from "react-router-dom";
+import BackGraund from "../components/BackGraund";
 
 function TaskPages() {
 
@@ -12,11 +13,11 @@ function TaskPages() {
 
 
     return (
-    <div className="w-screen h-screen bg-slate-500 p-6 flex">
+    <BackGraund>
         <div className="w-[500px] mx-auto space-y-4">
-            <div className="flex relative mb-6">
-                <button  onClick={() => navigate(-1)}className="flex left-0 top-0 bottom-5  text-slate-100"><ChevronsLeft /></button>
-                <h1 className="text-3xl text-slate-100 font-bold text-center">
+            <div className="flex relative mb-6 ">
+                <button  onClick={() => navigate(-1)}className=" left-0 top-0 bottom-0  text-slate-100"><ChevronsLeft /></button>
+                <h1 className="text-3xl text-slate-100 font-bold text-center justify-center">
                 Detalhes Da Tarefa
 
             </h1></div>
@@ -26,7 +27,7 @@ function TaskPages() {
             </div>
         </div>
 
-    </div>);
+    </BackGraund>);
 }
 
 

@@ -5,7 +5,7 @@ function AddTasks({onAddTaskSubmit}) {
     const [description, setDescription] = useState("");
     
     return(
-        <div className="space-y-4 p-6 bg-slate-200 rounded-md shadow flex flex-col">
+        <div className="space-y-4 p-6 bg-slate-200/95 rounded-md shadow flex flex-col">
             <input className="w-full border-slate-300 outline-slate-400 px-4 py-2 rounded-md" type="text" placeholder="Digite o título de sua tarefa!" value={title}
             onChange={(event) => setTitle(event.target.value) } />
             <input className="w-full border-slate-300 outline-slate-400 px-4 py-2 rounded-md" type="text" placeholder="descricão da tarefa!" value={description}
